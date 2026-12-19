@@ -1,8 +1,12 @@
-Reproducibility Scripts for: "Estimating personalized treatment rules in hierarchical networks with
-interference using dynamic weighted ordinary least squares"
+Reproducibility Scripts for: "Evaluating the performance of dynamic dynamic weighted ordinary
+least squares regression under violations of the partial interference
+assumption in hierarchical networks: a comparison of weighting
+approaches"
 
-This repository contains all coding scripts to reproduce the simulation results, figures, and table entries in the manuscript "personalized treatment rules in hierarchical networks with
-interference using dynamic weighted ordinary least squares" for the International Journal of Biostatistics.
+This repository contains all coding scripts to reproduce the simulation results, figures, and table entries in the manuscript "Evaluating the performance of dynamic dynamic weighted ordinary
+least squares regression under violations of the partial interference
+assumption in hierarchical networks: a comparison of weighting
+approaches" for submission to Communications in Statistics - Simulation and Computation.
 
 Analyses were conducted using R version 4.6.1 and package dependencies are managed using the 'renv' package for reproducibility.
 
