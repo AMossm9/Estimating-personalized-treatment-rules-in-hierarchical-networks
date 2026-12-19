@@ -5,10 +5,7 @@ version: 1.0.4
 date-released: "2026-12-19"
 license: "MIT"
 type: software
-abstract: "Coding scripts to reproduce simulation study results and figures in the manuscript titled Evaluating the performance of dynamic dynamic weighted ordinary
-least squares regression under violations of the partial interference
-assumption in hierarchical networks: a comparison of weighting
-approaches"
+abstract: "Coding scripts to reproduce simulation study results and figures in the manuscript titled Evaluating the performance of dynamic dynamic weighted ordinary least squares regression under violations of the partial interference assumption in hierarchical networks a comparison of weighting approaches"
 authors:
   - given-names: "Alexandra"
     family-names: "Mossman"
