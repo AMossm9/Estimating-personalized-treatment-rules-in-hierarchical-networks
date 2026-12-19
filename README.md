@@ -75,9 +75,4 @@ Estimating-personalized-treatment-rules-in-hierarchical-networks.Rproj
 renv.lock
 
 
-How to cite this material:
-
-To use this repository, please cite:
-
-10.5281/zenodo.23652754
 
