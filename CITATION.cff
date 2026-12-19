@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Please cite these scripts using the information below."
+title: "Estimating-personalized-treatment-rules-in-hierarchical-networks"
+version: 1.0.4
+date-released: "2026-12-19"
+license: "MIT"
+type: software
+abstract: "Coding scripts to reproduce simulation study results and figures in the manuscript titled Evaluating the performance of dynamic dynamic weighted ordinary
+least squares regression under violations of the partial interference
+assumption in hierarchical networks: a comparison of weighting
+approaches"
+authors:
+  - given-names: "Alexandra"
+    family-names: "Mossman"
+    affiliation: "University of Calgary"
+    orcid: "https://orcid.org/0009-0000-7557-1869"
+keywords:
+  - dynamic weighted ordinary least squares regression
+  - hierarchical
+  - interference
